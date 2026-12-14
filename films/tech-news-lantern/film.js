@@ -289,7 +289,7 @@ function story3(g, t) {
   const storm = Math.min(t, T.off[0]);
   QRS.forEach((q, k) => {     // light behind each code, switched on by rule, faster and faster, with a nervous flicker
     if (storm < q.t) return;
-    const x = QX + q.i * (QS + QG), y = QY + q.j * (QS + QG), fl = 1 - 0.35 * (hash(k * 3.3 + Math.floor(storm * 15)) > 0.8 ? seg(storm, 28, 30) : 0);
+    const x = QX + q.i * (QS + QG), y = QY + q.j * (QS + QG), fl = 1 - 0.35 * (hash(k * 3.3 + Math.floor(storm * 15)) > 0.8 ? seg(storm, T.qr[1] - 2.2, T.qr[1]) : 0);
     g.save(); g.globalAlpha = G * clamp(seg(storm, q.t, q.t + 0.15)) * fl; g.fillStyle = '#fff3d6'; g.shadowColor = rgba(WARM, 1); g.shadowBlur = 30; g.fillRect(x - 4, y - 4, QS + 8, QS + 8); g.restore();
   });
   for (let i = 0; i < 4; i++) {    // tower windows: red while vulnerable, gold once patched

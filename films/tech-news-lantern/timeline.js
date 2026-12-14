@@ -1,7 +1,12 @@
-// timeline.js — the one source of truth (120 BPM grid; section times match the first film so one set of voice files fits both).
+// timeline.js — the one source of truth (120 BPM grid).
+// The beats below were laid out on a 43.25 s draft; WARP stretches each story to fit the recorded ElevenLabs voice (voice/v1…v5).
 export const BPM = 120, BEAT = 0.5, FPS = 30;
-export const DUR = 43.25;
-export const T = {
+const DRAFT = 43.25;
+// [draft time, final time] knots: the curtains and the breath move to where each voice line ends
+const KN = [[0, 0], [7.0, 7.0], [16.5, 19.5], [26.0, 29.8], [36.7, 42.2], [DRAFT, 48.75]];
+const WARP = t => { for (let i = 1; i < KN.length; i++) { const [a0, b0] = KN[i - 1], [a1, b1] = KN[i]; if (t <= a1) return +(b0 + (t - a0) * (b1 - b0) / (a1 - a0)).toFixed(3); } return KN.at(-1)[1]; };
+export const DUR = WARP(DRAFT);
+const T0 = {
   // intro: darkness → pinhole → moon → the lamp turns on
   hole: 0.15, moon: [0.35, 1.25], layersOn: [1.3, 1.7, 2.1, 2.5], winOn: [2.0, 3.6],
   title: 2.6, date: 3.1, lanterns: [3.4, 3.6, 3.8],
@@ -18,6 +23,7 @@ export const T = {
   // breath + outro
   breath: [36.3, 36.7], out: 36.7, ticks: [36.9, 37.15, 37.4], swap: 37.6, cta: 38.4, stamp: 40.75, pull: [41.4, 43.25],
 };
+export const T = Object.fromEntries(Object.entries(T0).map(([k, v]) => [k, Array.isArray(v) ? v.map(WARP) : WARP(v)]));
 export const SHOTS = [
   { id: 'intro', t0: 0, t1: T.cur1 },
   { id: 's1', t0: T.cur1, t1: T.cur2 },
