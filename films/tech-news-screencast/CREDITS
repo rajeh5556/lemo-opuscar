@@ -1,0 +1,19 @@
+«موجز» — أبرز الأخبار التقنية | 15 ديسمبر 2026 — Mascot Screencast cut — third-party material
+
+Fonts (SIL Open Font License 1.1, files in fonts/, fetched by tools/fonts.sh)
+- IBM Plex Sans Arabic — IBM — https://github.com/google/fonts/tree/main/ofl/ibmplexsansarabic (fonts/OFL-ibmplexsansarabic.txt)
+- Inter — Rasmus Andersson — https://github.com/google/fonts/tree/main/ofl/inter (fonts/OFL-inter.txt)
+- JetBrains Mono — JetBrains — https://github.com/google/fonts/tree/main/ofl/jetbrainsmono (OFL 1.1)
+
+Music: composed in code (audio/sound.py) and played on sampled instruments, both CC0 / public domain:
+- VSCO 2 Community Edition — Versilian Studios (CC0)
+- VCSL, Versilian Community Sample Library — Versilian Studios (CC0)
+The mascot's chiptune voice, its 8-bit steps and the other sound effects are synthesised in code (audio/sound.py), driven by the film's events.
+Voice: ElevenLabs, voice "Rawi" (model eleven_v4), generated on the user's ElevenLabs account (voice/v1–v5), under that plan's terms.
+Pictures: all drawn in code (HTML/CSS and SVG). The app «موجز» and the mascot «بِت» are original to this film.
+Company and product names appear as text only; no logos, no real interfaces.
+
+News sources (checked 15 December 2026)
+- Gemini Agent: androidauthority.com/google-gemini-agent-launch-3746276/ · technology.org/2026/12/15/google-free-gemini-agent-tab-email-scheduling-errands/
+- Apple Intelligence in China: 9to5mac.com/2026/11/03/ios-27-3-brings-apple-intelligence-features-to-china/ · en.3dmgame.com/news/13645
+- Changi Airport breach: changiairport.com/en/corporate/our-media-hub/newsroom/2026/cybersecurity-incident.html · asiaone.com/singapore/changi-airport-passenger-data-stolen-cybersecurity-incident · hackread.com/singapore-changi-airport-breach-passport-data-stolen/ · asiadaily.org/news/22900/
